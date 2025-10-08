@@ -266,12 +266,12 @@ export default function DeviceDetailPage({ token }) {
               <RadioGroup value={colorMode} onValueChange={handleColorChange} className="flex gap-3">
                 <div className="flex-1">
                   <RadioGroupItem
-                    data-testid="color-warm"
                     value="warm"
                     id="warm"
                     className="peer sr-only"
                   />
                   <Label
+                    data-testid="color-warm"
                     htmlFor="warm"
                     className="flex h-12 cursor-pointer items-center justify-center rounded-xl border border-white/10 bg-white/5 text-sm font-medium peer-data-[state=checked]:border-[#137fec] peer-data-[state=checked]:bg-[#137fec]/20 peer-data-[state=checked]:text-[#137fec] hover:bg-white/10 transition-all"
                   >
@@ -280,12 +280,12 @@ export default function DeviceDetailPage({ token }) {
                 </div>
                 <div className="flex-1">
                   <RadioGroupItem
-                    data-testid="color-cool"
                     value="cool"
                     id="cool"
                     className="peer sr-only"
                   />
                   <Label
+                    data-testid="color-cool"
                     htmlFor="cool"
                     className="flex h-12 cursor-pointer items-center justify-center rounded-xl border border-white/10 bg-white/5 text-sm font-medium peer-data-[state=checked]:border-[#137fec] peer-data-[state=checked]:bg-[#137fec]/20 peer-data-[state=checked]:text-[#137fec] hover:bg-white/10 transition-all"
                   >
@@ -294,12 +294,12 @@ export default function DeviceDetailPage({ token }) {
                 </div>
                 <div className="flex-1">
                   <RadioGroupItem
-                    data-testid="color-daylight"
                     value="daylight"
                     id="daylight"
                     className="peer sr-only"
                   />
                   <Label
+                    data-testid="color-daylight"
                     htmlFor="daylight"
                     className="flex h-12 cursor-pointer items-center justify-center rounded-xl border border-white/10 bg-white/5 text-sm font-medium peer-data-[state=checked]:border-[#137fec] peer-data-[state=checked]:bg-[#137fec]/20 peer-data-[state=checked]:text-[#137fec] hover:bg-white/10 transition-all"
                   >
